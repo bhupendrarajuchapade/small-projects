@@ -1,0 +1,60 @@
+        <!DOCTYPE html>
+        <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>waste management</title>
+            <link rel="stylesheet" href="wastemanagement.css">
+            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+        </head>
+        <body>
+        <header>
+            <button onclick="
+              toggleDropdown()"
+            ><i class="fa-solid fa-ellipsis"></i></button>
+            <p>Waste Management</p>
+            <div class="dropdown hidden" >
+                <ul>
+                    <li><i class="fa-solid fa-recycle"></i><a href="#">process</a></li>
+                    <li><i class="fa-solid fa-bolt"></i><a href='#'>img of waste</a></li>
+                    <li><i class="fa-solid fa-gift"></i><a href='#'>Reward</a></li>
+                    <li><i class="fa-solid fa-blog"></i><a href="#">Blog</a></li>
+                    <li><i class="fa-sharp-duotone fa-regular fa-arrow-right-to-bracket"></i><a href="#">Login</a></li>
+                    <li><i class="fa-sharp fa-solid fa-question"></i><a href="#">Services</a></li>
+                    <li><i class="fa-solid fa-comment"></i><a href="#">Feedback</a></li>
+                </ul>
+            </div>
+        </header>
+        
+        <div class="input">
+            <input type="text" placeholder="Enter input">
+        </div>
+
+        <div class="bar">
+            <a href="#"><i class="fa-duotone fa-solid fa-arrow-right-to-bracket"></i>login</a> 
+            <a href="#"><i class="fa-solid fa-leaf"></i>Share image of waste</a>
+            <a href="#"><i class="fa-regular fa-transformer-bolt"></i>Waste into Energy</a>
+            <a href="#"><i class="fa-solid fa-gift"></i>Reward</a>
+            <a href="#"><i class="fa-etch fa-solid fa-comment"></i>Feedback</a>
+            <a href="#"><i class="fa-solid fa-phone"></i>Contact us</a>
+        </div>
+        
+        <div class="section"></div>
+        <div class="background">
+            <img src="https://wallpapercave.com/wp/wp6286126.jpg" alt="eco">
+        </div>
+        
+                
+        <script>
+             function toggleDropdown() {
+             const dropdown = document.querySelector(".dropdown");
+             dropdown.classList.toggle("hidden");
+        }
+        </script>
+
+
+
+       
+
+        </body>
+        </html>
